@@ -1,0 +1,24 @@
+* text=auto
+
+*.md text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf
+*.TXT text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.editorconfig text eol=lf
+*.gitattributes text eol=lf
+*.gitignore text eol=lf
+*.citation-allowlist text eol=lf
+CODEOWNERS text eol=lf
+LICENSE text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary

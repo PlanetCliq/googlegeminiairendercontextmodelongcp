@@ -1,0 +1,8 @@
+# One trusted primary-source host per line. Keep entries narrowly scoped.
+# Use primary vendor documentation for product capabilities and availability.
+ai.google.dev
+cloud.google.com
+support.google.com
+gst.gov.in
+cbic-gst.gov.in
+cbic.gov.in

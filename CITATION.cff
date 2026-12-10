@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite it using the metadata below.
+title: "Gemini Model Catalog & Technical Reference"
+type: software
+authors:
+  - name: dravasp
+version: "4.0"
+date-released: 2026-12-10
+repository-code: "https://github.com/dravasp/googlegeminiairendercontextmodelongcp"
+url: "https://github.com/dravasp/googlegeminiairendercontextmodelongcp"
+license: MIT
