@@ -102,6 +102,119 @@
 
 ---
 
+Purchase Pay as You Go AI Credits starting at 
+
+<div align="center">
+
+# ◈ AI Credit Packages — Billing & Compliance Reference
+
+**Version:** 1.0 · **Date:** December 10, 2026 · **Jurisdiction:** India (GST)
+
+</div>
+
+---
+
+## <sub>TABLE OF CONTENTS</sub>
+
+1. [Credit Packages — Multi-Currency](#1-credit-packages--multi-currency)
+2. [Limitations & Requirements](#2-limitations--requirements)
+3. [Overconsumption & Pro-Rata Billing](#3-overconsumption--pro-rata-billing)
+4. [GST / HSN-SAC — Google Cloud (India)](#4-gst--hsn-sac--google-cloud-india)
+5. [Claiming Input Tax Credit (ITC)](#5-claiming-input-tax-credit-itc)
+
+---
+
+## 1. Credit Packages — Multi-Currency
+
+> **FX rates (Dec 10, 2026):** 1 USD = ₹92.41 · 1 GBP = ₹120.25 · 1 AED = ₹25.13
+
+| Credits | INR (list) | USD | GBP | AED | Per-credit (INR) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **2,500** | ₹2,450 | $26.51 | £20.37 | AED 97.49 | ₹0.980 |
+| **5,000** | ₹4,900 | $53.02 | £40.75 | AED 195.00 | ₹0.980 |
+| **20,000** | ₹19,500 | $211.02 | £162.16 | AED 775.96 | **₹0.975** |
+
+> 💡 The 20,000-credit pack carries a **~0.5% volume discount** vs. the 2,500 / 5,000 packs.
+
+---
+
+## 2. Limitations & Requirements
+
+| Item | Detail |
+|:---|:---|
+| **Who can buy** | Google AI Pro or Ultra subscribers only (consumer plans) |
+| **What credits cover** | Overage usage *above* baseline quota (5-hour rolling window + weekly cap) |
+| **Consumption rate** | Credits consumed at standard Gemini Enterprise consumption pricing (per-token / per-image) |
+| **Overage toggle** | `AI Credit Overages` setting: **Never** (default) or **Always** |
+| **Refresh** | Purchased credits **do NOT refresh monthly** — one-time balance that depletes |
+| **Baseline quota** | Refreshes every **5 hours** (compute-based) + **weekly cap** (7 days) — independent of credits |
+| **Workspace accounts** | ❌ Cannot use AI credits (use seat-based billing instead) |
+| **Business / Cloud accounts** | ❌ Cannot use consumer AI credits (use PayGo or seat credits) |
+| **Free / AI Plus** | ❌ No credit overages available |
+
+---
+
+## 3. Overconsumption & Pro-Rata Billing
+
+| Scenario | Billing Behaviour |
+|:---|:---|
+| **Baseline quota exhausted** | `Overages = Always` → credits auto-deduct at Enterprise rates. `Overages = Never` → model access pauses until 5-hr window resets |
+| **Credits fully exhausted** | Model access pauses. No further charges. No auto-purchase. |
+| **Mid-month purchase** | Credits are **immediate** — no pro-rata. Full balance available from purchase timestamp. |
+| **Unused credits at month-end** | **Do NOT expire** with monthly quota refresh. Persist until consumed. |
+| **Workspace overages (Business)** | Billed as separate line item on next monthly invoice. Admin sets max overage cap per user. |
+| **Cloud PayGo over-quota** | Billed at end of billing cycle (monthly). No pro-rata — full cycle charge. |
+| **Cancellation / downgrade** | Unused purchased credits: **non-refundable**, non-transferable. Access stops immediately. |
+
+> ⚠️ **Key point:** There is **no pro-rata billing** for consumer credit packs. You pay the full listed price regardless of when in the month you purchase. Credits are a **prepaid balance**, not a subscription.
+
+---
+
+## 4. GST / HSN-SAC — Google Cloud (India)
+
+### Billing Entity & Rate
+
+| Entity | GST Rate | Condition |
+|:---|:---:|:---|
+| **Google Cloud India Private Limited** (billed in INR) | **18%** | Applies *regardless* of whether you have a GSTIN |
+| **Google Asia Pacific Pte Ltd** (contracted, billed in USD) | **0%** | Only if you have a **valid GSTIN** on file (since Feb 1, 2025) |
+| **Google Asia Pacific** (no GSTIN) | **18%** | Until you add a valid GSTIN |
+
+### Applicable SAC / HSN Codes
+
+| Code | Description | GST | When to Use |
+|:---|:---|:---:|:---|
+| **SAC 998315** | Hosting & IT infrastructure provisioning (cloud / managed services) | 18% | **Primary code** for Google Cloud / Gemini API usage |
+| SAC 998319 | Other IT services (data storage / processing, misc.) | 18% | Fallback if 998315 doesn't fit |
+| SAC 997331 | Licensing — right to use computer software | 18% | Software licence components |
+| HSN 8523 | Pre-developed software on physical medium / encryption key | 18% | ❌ **Not applicable** to SaaS / cloud (boxed software only) |
+
+---
+
+## 5. Claiming Input Tax Credit (ITC)
+
+| Step | Action |
+|:---:|:---|
+| **1** | Ensure your **GSTIN** is registered and active on GST portal |
+| **2** | Google Cloud India invoices show **CGST 9% + SGST 9%** (intra-state) or **IGST 18%** (inter-state) with SAC code |
+| **3** | Match invoice in **GSTR-2B** (auto-populated from Google's e-invoice / B2B filing) |
+| **4** | Claim ITC in **GSTR-3B** (monthly) or **GSTR-1** (if applicable) |
+| **5** | Retain invoice + contract for audit (minimum **6 years**) |
+
+> ⚠️ **Google Asia Pacific (Singapore entity):** Invoice is in USD, 0% GST (with GSTIN). You **cannot claim Indian ITC** because no Indian GST was charged. This is a cross-border service — treat as imported service under **Reverse Charge Mechanism (RCM)** if applicable, or simply no GST if the service is consumed outside India's taxable territory.
+
+> ⚠️ **Consumer AI Pro / Ultra (Google One):** Billed by Google Cloud India. 18% GST is **included** in the listed INR price (₹1,950 / ₹6,500 / ₹19,500 are GST-inclusive). For personal use, **no ITC claim** (not a business expense). For business use under a company GSTIN, ITC is claimable.
+
+---
+
+<div align="center">
+
+<sub>*Document generated Dec 10, 2026 · Sources: Google Cloud India pricing, GST Council notifications, SAC/HSN classification guidelines*</sub>
+
+</div>   
+
+AI credits let you keep using AI models and features when you hit a plan usage limit. AI credits are valid for 1 year.
+
 ## 3. Gemini Nano Banana 3 — Full Specification
 
 <sub>AI and ML > Gemini Platform > Models</sub>
@@ -477,7 +590,7 @@ Gemini Nano Banana 3 is Google's **flagship multimodal image generation and edit
 
 <div align="center">
 
-# ◈ Partner Models — Managed APIs on Gemini Platform
+# Partner Models — Managed APIs on Gemini Platform
 
 **Version:** 1.0 · **Date:** December 10, 2026 · **Scope:** Model Garden (MaaS) · Gemini Enterprise
 
@@ -495,6 +608,10 @@ Gemini Nano Banana 3 is Google's **flagship multimodal image generation and edit
 ---
 
 ## 1. Partner Model Catalog
+
+_________________________________________________________________________________________
+[Reference 1-click Postman API Workspace Collections - View](https://bit.ly/3To4cur)
+_________________________________________________________________________________________
 
 > **Legend:** GA = Generally Available · Preview = Research Preview · Deprecated = EOL scheduled
 
